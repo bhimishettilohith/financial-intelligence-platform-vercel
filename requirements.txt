@@ -1,12 +1,12 @@
-streamlit
+
+fastapi
 pandas
 numpy
-plotly
 openpyxl
 scikit-learn
+scipy
 matplotlib
 seaborn
-reportlab
 pyyaml
-fastapi
-uvicorn
+reportlab
+
