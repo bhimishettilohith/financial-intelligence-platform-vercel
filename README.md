@@ -4,13 +4,6 @@ An end-to-end financial analytics and intelligence platform designed to analyze 
 
 The platform combines a modern **React frontend** with a **FastAPI backend** and a SQLite financial database, providing an interactive interface for exploring financial data across companies and industry sectors.
 
-## 🚀 Live Deployment
-
-- **Frontend:** Deployed on Vercel
-- **Backend API:** https://financial-intelligence-platform-ver-seven.vercel.app
-- **API Documentation:** [FastAPI Swagger UI](https://financial-intelligence-platform-ver-seven.vercel.app/docs)
-- **Backend Health:** [Health Check](https://financial-intelligence-platform-ver-seven.vercel.app/api/v1/health)
-
 ## ✨ Features
 
 ### 1. Financial Overview
